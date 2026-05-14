@@ -7,17 +7,18 @@ import { motion } from "framer-motion";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 
 const certificates = [
-  //   {
-  //     title: "Frontend Development",
+  {
+    title: "ISC2 Candidate",
 
-  //     issuer: "Meta",
+    issuer: "ISC2",
 
-  //     image: "/certificates/frontend.jpg",
+    image: "/certificates/isc2-candidate.png",
 
-  //     credentialId: "META-2025-12345",
+    credentialId: "b5f7457a-1f1d-4e40-a379-9f6f89779bdc",
 
-  //     verifyUrl: "https://coursera.org/verify/example",
-  //   },
+    verifyUrl:
+      "https://www.credly.com/badges/b5f7457a-1f1d-4e40-a379-9f6f89779bdc/public_url",
+  },
 
   {
     title: "Build a free website with WordPress",
