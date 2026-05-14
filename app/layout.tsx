@@ -11,6 +11,7 @@ import GridBackground from "@/components/3d/grid-background";
 import MouseGlow from "@/components/3d/mouse-glow";
 import ParallaxBackground from "@/components/3d/parallax-background";
 import Providers from "@/components/common/providers";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata = {
   title: "Abishan Mainali",
@@ -46,6 +47,8 @@ export default function RootLayout({
         <Providers>{children}</Providers>
 
         <Footer />
+
+        <Analytics />
       </body>
     </html>
   );
